@@ -1,0 +1,6 @@
+{
+  "name": "Forma Atelier — Architecture & Interior Design",
+  "description": "Original concept demonstration for a luxury architecture and interior design practice by NOETILUX AI. Spaces shaped by intention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,161 @@
+{
+  "contract": "FL_R01_B_INTEGRATION_CONTRACT",
+  "projectId": "FL-D01",
+  "workPackage": "FL-D01-HF01",
+  "brand": "Forma Atelier",
+  "tagline": "Spaces shaped by intention.",
+  "industry": "Architecture and Interior Design",
+  "projectType": "Original Concept Demonstration — Not a Client Commission",
+  "attribution": "Designed and developed by NOETILUX AI.",
+  "additionalRecurringExpenditureINR": 0,
+  "sourceFingerprint": {
+    "algorithm": "SHA-256",
+    "baseline": "45b9b4f6f5b5b3fff5f72e36e0e915e7d1b51b89de37b7af929ac8e4cbc40d83",
+    "final": "d1550765b2e466a4262da8b933b01b0ee17d373fb3708564c9bf0d2a7555f602",
+    "referenceReviewedArchive": {
+      "filename": "forma-atelier-architecture-interior-design-dec-12-2026-12-23-30-am.zip",
+      "sha256": "a80e3413c07b5c80b8c9c0ab11f94fd3512f4786d8b70fb75716d8493ce83124"
+    },
+    "rollbackBackupArchive": {
+      "path": "backups/fl-d01-baseline-rollback.tar.gz",
+      "sha256": "a8c8715353427ba8e7584c1357e1f99d63b1aa0df1a620272c54994b7a2d597b"
+    }
+  },
+  "officialBusinessInquiryChannels": {
+    "scope": "NOETILUX AI website development and digital solution inquiries only (not fictional architectural commissions)",
+    "email": "noetiluxai@gmail.com",
+    "emailSubject": "Website Development Inquiry — FL-D01 Forma Atelier",
+    "whatsappNumber": "919067111988",
+    "whatsappUrl": "https://wa.me/919067111988",
+    "whatsappConfigured": true
+  },
+  "description": "Independent luxury architecture and interior design demonstration featuring self-hosted typography, responsive WebP architectural photography, six fictional monographs, category filtering with a focus-trapped accessible lightbox, live multi-surface material exploration, a lazy-loaded procedural Three.js 3D pavilion with hidden-tab/offscreen pause and 2D fallback, an animated six-stage design process timeline, three editorial essays, and a local-only consultation brief studio.",
+  "routing": {
+    "mode": "hash",
+    "basePath": "./",
+    "subdirectoryCompatible": true,
+    "exampleDeepLink": "./#/projects/the-courtyard-residence",
+    "functionalRoutes": [
+      "#/",
+      "#/studio",
+      "#/projects",
+      "#/projects/the-courtyard-residence",
+      "#/projects/terra-house",
+      "#/projects/the-urban-loft",
+      "#/projects/stillwater-retreat",
+      "#/projects/meridian-workspace",
+      "#/projects/the-ivory-residence",
+      "#/services",
+      "#/process",
+      "#/materials",
+      "#/journal",
+      "#/journal/designing-spaces-around-natural-light",
+      "#/journal/the-role-of-materials-in-timeless-interiors",
+      "#/journal/balancing-functionality-and-architectural-aesthetics",
+      "#/contact",
+      "#/privacy"
+    ]
+  },
+  "implementedFeatures": [
+    "Full-screen cinematic architectural hero with responsive WebP srcSet, controlled parallax, and architectural line reveal",
+    "Original geometric FA architectural monogram SVG and self-hosted Cormorant Garamond + Manrope WOFF2 typography",
+    "Six original fictional architectural projects with detailed monograph pages, elevation/section plates, and spatial zoning diagrams",
+    "Interactive project gallery with Residential, Commercial, Hospitality, and Interior Design filters plus focus-trapped, Escape-dismissible full-screen lightbox",
+    "Interactive 8-material explorer driving a live multi-surface interior perspective composition and daylight lighting modes",
+    "Route-lazy procedural Three.js 3D architectural pavilion massing model with exploded layers slider, damped camera presets, software-WebGL guard, offscreen and hidden-tab suspension, reduced-motion mode, and 2D axonometric fallback",
+    "Six architectural service presentations with honest non-licensure disclosure",
+    "Six-stage scroll-linked editorial design process timeline",
+    "Three original architectural journal essays with custom vector diagrams",
+    "Validated local-only consultation brief studio with preview, edit, copy, and .txt export plus strictly allowlisted NOETILUX AI email and WhatsApp website-development inquiry CTAs",
+    "Accessible mobile navigation drawer and lightbox (focus trap, Escape close, focus restore, body scroll lock, landmark inert/aria-hidden)",
+    "Global reduced-motion detection and manual user toggle"
+  ],
+  "technologyStack": {
+    "packageManager": "bun (bun.lock)",
+    "framework": "React 19 + TypeScript 7 + Vite 8",
+    "styling": "Tailwind CSS v4",
+    "fonts": "Self-hosted @fontsource/cormorant-garamond & @fontsource/manrope (SIL OFL 1.1)",
+    "motion": "motion (Framer Motion)",
+    "spatial3D": "Three.js (lazy-loaded three-vendor chunk, OrbitControls, RoomEnvironment, procedural CanvasTextures)",
+    "icons": "lucide-react",
+    "testing": "Vitest (unit & security) + Playwright spec authored (e2e/forma-atelier.spec.ts)"
+  },
+  "buildInstructions": [
+    "bun install",
+    "bun run lint",
+    "bun run test",
+    "bun audit",
+    "bun run build"
+  ],
+  "independentPreviewInstructions": [
+    "bun install",
+    "bun run build",
+    "bun run preview"
+  ],
+  "browserE2EInstructions": [
+    "npx playwright install chromium",
+    "npx playwright test"
+  ],
+  "productionBuildMetrics": {
+    "distTotalSize": "2.7 MB",
+    "initialEntryChunkJS": "115.18 kB raw / 31.77 kB gzip",
+    "initialHomeRouteTotalJS": "683.23 kB raw / 208.48 kB gzip (index + react-vendor + motion-vendor + rolldown-runtime)",
+    "lazy3DMaterialsStudioTotalJS": "622.84 kB raw / 153.51 kB gzip (MaterialsPage + three-vendor, deferred to #/materials)",
+    "cssBundle": "42.32 kB raw / 8.11 kB gzip",
+    "optimizedWebPAssetsTotal": "920 KB across 12 variants (673.88 kB desktop set / 264.46 kB mobile set)",
+    "preservedRawOriginalsExcludedFromDist": "4.7 MB (6 JPEGs in originals/images/)"
+  },
+  "testResults": {
+    "build": "PASS",
+    "typeCheck": "PASS",
+    "unitTests": "PASS (5/5)",
+    "securityTests": "PASS (20/20 — unit, static source, and production bundle checks)",
+    "dependencyAudit": "PASS (bun audit: 0 vulnerabilities across 135 packages)",
+    "browserTests": "NOT RUN (Playwright suite authored in e2e/forma-atelier.spec.ts; no Chromium binary in container)",
+    "responsiveTests": "NOT RUN (no headless browser available in container)",
+    "lighthouse": "NOT RUN (no headless browser available in container)",
+    "liveSecurityHeaders": "NOT RUN (headers authored in public/_headers and docs/HOSTING_SECURITY_HEADERS.md; verify on target host)"
+  },
+  "screenshots": {
+    "desktop": [],
+    "mobile": [],
+    "status": "NOT_RUN_PENDING_LOCAL_OR_CI_CHROMIUM_CAPTURE"
+  },
+  "assetProvenance": {
+    "preservedOriginals": [
+      "originals/images/courtyard_residence_hero_1797014456751.jpg",
+      "originals/images/terra_house_villa_1797014456869.jpg",
+      "originals/images/urban_loft_interior_1797014458388.jpg",
+      "originals/images/stillwater_retreat_pavilion_1797014459099.jpg",
+      "originals/images/meridian_workspace_atrium_1797014459405.jpg",
+      "originals/images/ivory_residence_salon_1797014460766.jpg"
+    ],
+    "optimizedDisplayWebP": [
+      "src/media/images/courtyard_residence_hero-1600.webp",
+      "src/media/images/courtyard_residence_hero-800.webp",
+      "src/media/images/terra_house_villa-1200.webp",
+      "src/media/images/terra_house_villa-720.webp",
+      "src/media/images/urban_loft_interior-1200.webp",
+      "src/media/images/urban_loft_interior-720.webp",
+      "src/media/images/stillwater_retreat_pavilion-1200.webp",
+      "src/media/images/stillwater_retreat_pavilion-720.webp",
+      "src/media/images/meridian_workspace_atrium-1200.webp",
+      "src/media/images/meridian_workspace_atrium-720.webp",
+      "src/media/images/ivory_residence_salon-1200.webp",
+      "src/media/images/ivory_residence_salon-720.webp"
+    ],
+    "vectorAndProceduralAssets": "100% original authored SVG diagrams, FA monogram, and procedural Canvas2D WebGL textures",
+    "fonts": [
+      "Cormorant Garamond (SIL OFL 1.1 — self-hosted via @fontsource/cormorant-garamond)",
+      "Manrope (SIL OFL 1.1 — self-hosted via @fontsource/manrope)"
+    ],
+    "commercialUseVerificationStatus": "PENDING_OWNER_SIGNOFF_RELEASE_BLOCKER"
+  },
+  "remainingReleaseBlockers": [
+    "Owner commercial-use terms verification (or licensed photography replacement) for the 6 platform-generated architectural images prior to public hosting (FA-F06).",
+    "Execution of Playwright browser E2E, responsive screenshots, and Lighthouse audits in a Chromium-capable environment (FA-F13).",
+    "Live HTTP response header verification (CSP, HSTS, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) on the chosen static hosting platform (FA-F12)."
+  ],
+  "deploymentStatus": "NOT_DEPLOYED_LOCAL_PREVIEW_ONLY",
+  "verifiedDemoUrl": null
+}
